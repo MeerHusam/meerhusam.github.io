@@ -1,0 +1,131 @@
+{
+ "_source": "khutbah.dev/makkah/1261106 (reader text, word times) and khutbah.dev/api/quran/9/72; times are seconds into /audio/ayah-9-72.m4a",
+ "khateeb": {
+  "ar": [
+   "وأما",
+   "ما",
+   "أعده",
+   "الله",
+   "للمؤمنين،",
+   "فنعيم",
+   "لا",
+   "ينقطع،",
+   "وفضل",
+   "لا",
+   "ينفد،"
+  ],
+  "t": [
+   [
+    0.44,
+    0.86
+   ],
+   [
+    0.98,
+    1.06
+   ],
+   [
+    1.2,
+    1.6
+   ],
+   [
+    1.7,
+    1.98
+   ],
+   [
+    2.1,
+    2.96
+   ],
+   [
+    3.4,
+    3.96
+   ],
+   [
+    4.14,
+    4.24
+   ],
+   [
+    4.32,
+    4.9
+   ],
+   [
+    5.3,
+    5.78
+   ],
+   [
+    6,
+    6.1
+   ],
+   [
+    6.22,
+    6.78
+   ]
+  ],
+  "en": "As for what Allah has prepared for the believers, it is bliss that never ends and bounty that never runs out,"
+ },
+ "ayah": {
+  "ar": [
+   "وَعَدَ",
+   "ٱللَّهُ",
+   "ٱلۡمُؤۡمِنِينَ",
+   "وَٱلۡمُؤۡمِنَٰتِ",
+   "جَنَّـٰتٖ",
+   "تَجۡرِي",
+   "مِن",
+   "تَحۡتِهَا",
+   "ٱلۡأَنۡهَٰرُ",
+   "خَٰلِدِينَ",
+   "فِيهَا",
+   "وَمَسَٰكِنَ",
+   "طَيِّبَةٗ",
+   "فِي",
+   "جَنَّـٰتِ",
+   "عَدۡنٖۚ",
+   "وَرِضۡوَٰنٞ",
+   "مِّنَ",
+   "ٱللَّهِ",
+   "أَكۡبَرُۚ",
+   "ذَٰلِكَ",
+   "هُوَ",
+   "ٱلۡفَوۡزُ",
+   "ٱلۡعَظِيمُ"
+  ],
+  "recitedFrom": 16,
+  "t": [
+   [
+    7.34,
+    8.36
+   ],
+   [
+    8.62,
+    8.8
+   ],
+   [
+    8.86,
+    9.74
+   ],
+   [
+    9.94,
+    10.4
+   ],
+   [
+    11.06,
+    11.78
+   ],
+   [
+    11.96,
+    12.12
+   ],
+   [
+    12.24,
+    12.78
+   ],
+   [
+    12.9,
+    13.58
+   ]
+  ],
+  "en": "But the greatest bliss is the Good Pleasure of Allâh. That is the supreme success.",
+  "full": "Allâh has promised the believers - men and women, - Gardens under which rivers flow to dwell therein forever, and beautiful mansions in Gardens of ‘Adn (Eden Paradise). But the greatest bliss is the Good Pleasure of Allâh. That is the supreme success.",
+  "source": "Hilali & Khan"
+ }
+}
