@@ -1,0 +1,48 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/2l9dbbd71hq-l.js"
+3:"/_next/static/chunks/36hdb0ajqqzl4.js"
+4:I[22016,["$2","$3"],""]
+5:I[58275,["$2"],"Clock"]
+6:I[58275,["$2"],"Light"]
+7:"/_next/static/chunks/12zzghlqdi8c5.js"
+8:I[39756,["$7"],"default"]
+9:I[37457,["$7"],"default"]
+10:"/_next/static/chunks/2zz590dj6tsdb.js"
+11:I[86553,["$2","$10"],"default"]
+12:I[97367,["$7"],"OutletBoundary"]
+13:"$Sreact.suspense"
+16:"ViewportBoundary"
+17:I[97367,["$7"],"$16"]
+18:"MetadataBoundary"
+19:I[97367,["$7"],"$18"]
+:HL["/_next/static/chunks/00fqk82qnyfxm.css","style"]
+:HL["/_next/static/chunks/2-6kx_7gdx7jb.css","style"]
+:HL["/_next/static/chunks/1du5c5doth4jk.css","style"]
+b:X
+e:X
+e:C
+f:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","div",null,{"className":"e8RtRq_variable","children":["$","$L11",null,{}]}],[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1du5c5doth4jk.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/2zz590dj6tsdb.js","async":true}]],["$","$L12",null,{"children":["$","$13",null,{"name":"Next.MetadataOutlet","children":"$@14"}]}]]}],"p":"$@15","v":null,"s":"$b"}}]]
+c:[["children",{"s":"recite","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$L9",null,{}]}]]}],"p":"$@d","v":"$e","s":"$b"},"c":"$Qf"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/00fqk82qnyfxm.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/2-6kx_7gdx7jb.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/2l9dbbd71hq-l.js","async":true}]],["$","html",null,{"lang":"en","className":"fsGLkq_variable i78wxq_variable ZcH0Jq_variable antialiased","suppressHydrationWarning":true,"style":{"--moon":"url(/moon/15.webp)"},"children":["$","body",null,{"children":[["$","script",null,{"dangerouslySetInnerHTML":{"__html":"var r=document.documentElement,m=(location.pathname==='/'&&innerWidth<=800?'/astra/moon/':'/moon/')+Math.round((Date.now()-Date.UTC(2000,0,6,18,14))/2551442877%1*30)%30+'.webp',l=document.createElement('link');r.style.setProperty('--moon','url('+m+')');l.rel='preload';l.as='image';l.href=m;l.fetchPriority='high';document.head.append(l);try{var t=localStorage.theme;if(t=='day'||t=='night')r.dataset.theme=t;else if(location.pathname.startsWith('/astra/c')||!location.pathname.startsWith('/astra'))r.dataset.theme='night'}catch(e){}"}}],["$","a",null,{"href":"#main","className":"sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:bg-bg focus:px-4 focus:py-2","children":"Skip to the text"}],["$","header",null,{"className":"_2DaYaa_header site-head","children":[["$","$L4",null,{"href":"/","prefetch":false,"aria-label":"Meer Husamuddin home","className":"_2DaYaa_signature","children":[["$","svg",null,{"viewBox":"0 0 60 36","fill":"none","stroke":"currentColor","strokeWidth":"4.5","aria-label":"MH","role":"img","children":["$","path",null,{"d":"M3 33 10 5h1l5 21L32 5h1l-7 28M40 3l-7 30m23-30-7 30M36 18h17"}]}],["$","$L5",null,{}]]}],["$","nav",null,{"aria-label":"Portfolio","children":[["$","a",null,{"href":"/#work","children":"Work"}],["$","a",null,{"href":"/#about","children":"About"}],["$","a",null,{"href":"mailto:meerhusamm@gmail.com","children":["Email ",["$","svg",null,{"className":"_2DaYaa_arrow","viewBox":"0 0 16 16","fill":"none","stroke":"currentColor","strokeWidth":"1.5","aria-hidden":true,"children":["$","path",null,{"d":"M2 14 14 2M3 2h11v11"}]}]]}],["$","$L6",null,{}]]}]]}],["$","main",null,{"id":"main","children":["$","$L8",null,{"parallelRouterKey":"children","template":["$","$L9",null,{}],"notFound":[["$","section",null,{"className":"wrap space-y-5 pt-14","children":[["$","h1",null,{"className":"text-[2.125rem] md:text-[3.5rem]","children":"There’s nothing at this address."}],["$","p",null,{"children":["$","$L4",null,{"href":"/","className":"link","children":"Go to the home page"}]}]]}],[]]}]}]]}]}]]}],"p":"$@a","v":null,"s":"$b"},"c":"$Qc"},"h":{"r":["$","$1","h",{"children":[null,["$","$L17",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#f0f4f9","media":"(prefers-color-scheme: light)"}],["$","meta","3",{"name":"theme-color","content":"#09132d","media":"(prefers-color-scheme: dark)"}]]}],["$","$L19",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$13",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Recite any ayah | Meer Husamuddin"}],["$","meta","1",{"name":"description","content":"Every star is an ayah. They go out as you recite, until yours is left."}],["$","link","2",{"rel":"canonical","href":"https://meerhusam.github.io/recite/"}],["$","meta","3",{"property":"og:title","content":"Recite any ayah | Meer Husamuddin"}],["$","meta","4",{"property":"og:description","content":"Every star is an ayah. They go out as you recite, until yours is left."}],["$","meta","5",{"property":"og:url","content":"https://meerhusam.github.io/recite/"}],["$","meta","6",{"property":"og:site_name","content":"Meer Husamuddin"}],["$","meta","7",{"property":"og:image","content":"https://meerhusam.github.io/opengraph-image.png?opengraph-image.0njpdalxujlpm.png"}],["$","meta","8",{"property":"og:image:type","content":"image/png"}],["$","meta","9",{"property":"og:image:width","content":"1200"}],["$","meta","10",{"property":"og:image:height","content":"630"}],["$","meta","11",{"property":"og:image:alt","content":"Meer Husamuddin, software engineer in Riyadh. The moon above the dunes, surrounded by the waveform of a khutbah.\n"}],"$L1a","$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25"]}]}],null]}],"$L26"]}],"p":"$@27","v":null,"s":"$b"}},"u":"$@28","b":"k5HgjDwmANMCXTMN-ronT"}
+29:I[27201,["$7"],"IconMark"]
+14:null
+1a:["$","meta","12",{"property":"og:type","content":"website"}]
+1b:["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}]
+1c:["$","meta","14",{"name":"twitter:title","content":"Recite any ayah | Meer Husamuddin"}]
+1d:["$","meta","15",{"name":"twitter:description","content":"Every star is an ayah. They go out as you recite, until yours is left."}]
+1e:["$","meta","16",{"name":"twitter:image","content":"https://meerhusam.github.io/opengraph-image.png?opengraph-image.0njpdalxujlpm.png"}]
+1f:["$","meta","17",{"name":"twitter:image:alt","content":"Meer Husamuddin, software engineer in Riyadh. The moon above the dunes, surrounded by the waveform of a khutbah.\n"}]
+20:["$","meta","18",{"name":"twitter:image:type","content":"image/png"}]
+21:["$","meta","19",{"name":"twitter:image:width","content":"1200"}]
+22:["$","meta","20",{"name":"twitter:image:height","content":"630"}]
+23:["$","link","21",{"rel":"icon","href":"/icon.png?icon.2i6b4pf8cb-el.png","sizes":"96x96","type":"image/png"}]
+24:["$","link","22",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.0n4a_gd4a9ap9.png","sizes":"180x180","type":"image/png"}]
+25:["$","$L29","23",{}]
+26:["$","meta",null,{"name":"next-size-adjust","content":""}]
+b:300
+28:true
+b:C
+d:"$undefined"
+a:"$undefined"
+27:"$undefined"
+15:"$undefined"

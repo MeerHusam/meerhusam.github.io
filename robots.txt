@@ -1,0 +1,4 @@
+User-Agent: *
+Allow: /
+
+Sitemap: https://meerhusam.github.io/sitemap.xml

@@ -1,0 +1,8 @@
+:HL["/_next/static/chunks/00fqk82qnyfxm.css","style"]
+:HL["/_next/static/chunks/2-6kx_7gdx7jb.css","style"]
+:HL["/_next/static/media/amiri_quran_full-s.p.0ysppekh_wdh4.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/anek-s.p.1oed8plaou1de.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/chunks/1du5c5doth4jk.css","style"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"recite","h":96,"c":"$Q2"}]]
+0:{"b":"k5HgjDwmANMCXTMN-ronT","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

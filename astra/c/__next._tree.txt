@@ -1,0 +1,12 @@
+:HL["/_next/static/chunks/00fqk82qnyfxm.css","style"]
+:HL["/_next/static/chunks/2-6kx_7gdx7jb.css","style"]
+:HL["/_next/static/media/anek-s.p.1oed8plaou1de.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/chunks/2hyqqov56d6fa.css","style"]
+:HL["/astra/stars-tall.webp","image",{"media":"(max-width: 800px)"}]
+:HL["/astra/earthshine.webp","image"]
+:HL["/observatory/wadi-small.webp","image",{"media":"(max-width: 800px)"}]
+:HL["/observatory/wadi.webp","image",{"media":"(width > 800px)"}]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":"c","h":96,"c":"$Q3"}]]
+1:[["children",{"s":"astra","h":96,"c":"$Q2"}]]
+0:{"b":"k5HgjDwmANMCXTMN-ronT","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
